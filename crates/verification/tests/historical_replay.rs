@@ -1,7 +1,6 @@
 use alloy::primitives::{address, Address, Bytes, U256, B256 as H256};
 use invariants::{run_invariants, Invariant, OracleBoundInvariant, SolvencyInvariant, SupplyIntegrityInvariant};
 use shared_types::TransactionPayload;
-use std::str::FromStr;
 use std::time::Instant;
 use verification::simulate_transaction;
 
@@ -36,7 +35,7 @@ async fn test_historical_exploit_replay() {
             tx_hash: "0xc310a500780e4e5b61b188c7de2de12b45fc505f945b92c682a5f22a4722765c",
             fork_block: 16817995,
             from: address!("5f259f65b988f62c8e063289f775f7d4907797f1"),
-            to: address!("ebc69f705131718ba5a16411301e403e29cf967393d3036e8937b2ec9c6313b9"),
+            to: address!("ebc29199c817dc47ba12e3f86102564d640cbf99"),
             calldata_hex: "0xede888890000000000000000000000000000000000000000000000000000000000000000",
             value: U256::ZERO,
         },
