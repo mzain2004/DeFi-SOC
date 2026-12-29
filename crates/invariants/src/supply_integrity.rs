@@ -41,7 +41,7 @@ impl Invariant for SupplyIntegrityInvariant {
                 .any(|(addr, slot)| *addr == change.address && *slot == change.storage_slot);
 
             if is_supply_slot && change.before != change.after {
-                let is_whitelisted = calldata_selector.map_or(false, |sel| {
+                let is_whitelisted = calldata_selector.is_some_and(|sel| {
                     self.whitelisted_selectors.contains(&sel)
                 });
 

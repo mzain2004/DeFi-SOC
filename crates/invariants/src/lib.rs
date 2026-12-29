@@ -29,7 +29,7 @@ pub fn run_invariants(
 #[cfg(test)]
 mod tests {
     use super::*;
-    use alloy::primitives::{address, bytes, Address, U256};
+    use alloy::primitives::{address, U256};
     use verification::StateChange;
 
     fn sample_tx(calldata: Vec<u8>) -> TransactionPayload {
